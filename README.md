@@ -14,11 +14,11 @@ It was at-home-tools' `eventlogs` package until shared packages got repositories
 ## Using it
 
 ```text
-require github.com/romaine-life/eventlogs v0.1.0
+require forgejo.romaine.life/romaine-life/eventlogs v0.1.0
 ```
 
 ```go
-import "github.com/romaine-life/eventlogs"
+import "forgejo.romaine.life/romaine-life/eventlogs"
 ```
 
 ## Testing
