@@ -4,7 +4,7 @@ go 1.26.1
 
 require (
 	forgejo.romaine.life/romaine-life/netfs v0.1.0
-	github.com/romaine-life/logline v0.1.5
+	github.com/romaine-life/logline v0.1.6
 	golang.org/x/sys v0.49.0
 )
 

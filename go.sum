@@ -2,7 +2,7 @@ forgejo.romaine.life/romaine-life/netclient v0.1.1 h1:LT25etmxR5ikx2U7H62AEl0ZWE
 forgejo.romaine.life/romaine-life/netclient v0.1.1/go.mod h1:kBy//rRAWIAPqiZIlO2yjVmu0fLRU7D/HU3olHbGRkI=
 forgejo.romaine.life/romaine-life/netfs v0.1.0 h1:fapcsHYJlms24d7VjD2TdpKTSjaDxiOng5WCQDH0Rrk=
 forgejo.romaine.life/romaine-life/netfs v0.1.0/go.mod h1:FITD8rm6BhF7lLJxj5jKrtNvbVihLK2XjOwmwQPAB6Y=
-github.com/romaine-life/logline v0.1.5 h1:z1b1u03xHjU83gh3KqXjvHO3vw1bTWO39XJyUBYezf4=
-github.com/romaine-life/logline v0.1.5/go.mod h1:zJcP0wuqoC+eolAaPsbT7rD+Ia9tHkPLeAiFXuh6jbo=
+github.com/romaine-life/logline v0.1.6 h1:/g0PVP/mMOp0+QS4tpX2hpywdR3zWKqdKjDj/z/WzDY=
+github.com/romaine-life/logline v0.1.6/go.mod h1:zJcP0wuqoC+eolAaPsbT7rD+Ia9tHkPLeAiFXuh6jbo=
 golang.org/x/sys v0.49.0 h1:XbzkgYJHdqh/8m2Uu0W/dQv8nktxx4BFHp1M0gROTXA=
 golang.org/x/sys v0.49.0/go.mod h1:hNLxWAXmnKAxqDtdwIYC4bM9oQPEecfsnNMuSxOs3og=
