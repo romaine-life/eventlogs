@@ -2,7 +2,33 @@
 name = "eventlogs"
 version = "0.1.0"
 edition = "2024"
-description = "The Rust crate for eventlogs, beside the Go package, which it takes over a part at a time (ATT-52)"
+description = "Copies the PC's Windows event logs to the NAS, as the Go package beside it does (ATT-92, ATT-52)"
 license = "MIT"
 repository = "https://forgejo.romaine.life/romaine-life/eventlogs"
 publish = false
+
+[dependencies]
+# Go's file calls (Open, OpenFile, Rename, Remove, MkdirAll, ReadFile, IsNotExist) and their
+# errors in Go's words.
+goos = { git = "https://forgejo.romaine.life/romaine-life/goos", tag = "v0.1.4" }
+# The result file and the PC's registration, read and written as Go's encoding/json does.
+gojson = { git = "https://forgejo.romaine.life/romaine-life/gojson", tag = "v0.1.0" }
+# Go's path/filepath: Join, Base, Dir and Glob. The tag goos and netfs take, so the build
+# holds one copy.
+gopath = { git = "https://forgejo.romaine.life/romaine-life/gopath", tag = "v0.1.0" }
+# Go's ToLower, TrimSpace, %q and ParseUint, with Go's error words.
+gostrings = { git = "https://forgejo.romaine.life/romaine-life/gostrings", tag = "v0.1.2" }
+# Record times and archive stamps, parsed and written as Go's time package does.
+gotime = { git = "https://forgejo.romaine.life/romaine-life/gotime", tag = "v0.1.3" }
+# The export's lines, in the house's log format.
+logline = { git = "https://forgejo.romaine.life/romaine-life/logline", tag = "v0.1.7" }
+# Lists the share's folders, retrying a network error over a slow link, as the Go's Share. On
+# goos v0.1.4 too, so its errors are the one goos's is_not_exist recognises.
+netfs = { git = "https://forgejo.romaine.life/romaine-life/netfs", tag = "v0.1.8" }
+serde = { version = "1.0.229", features = ["derive"] }
+
+[dev-dependencies]
+# The comparison with Go reads the cases Go wrote (compare.rs).
+serde_json = "1.0.154"
+# Each test's share and staging folders in folders of their own.
+tempfile = "3.27.0"
