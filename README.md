@@ -33,11 +33,12 @@ eventlogs = { git = "https://forgejo.romaine.life/romaine-life/eventlogs", tag =
 | Go | Rust |
 | --- | --- |
 | `Logs`, `Log` | `logs()`, `Log` (`name`, `max_bytes`, `enable`) |
+| `StayAwake` | `stay_awake` (Windows) |
 | `Slug`, `PCName` | `slug`, `pc_name` |
 | `Start`, `Launches`, `LaunchLimit`, `Ancestry`, `CountLaunches` | `Start`, `Launches`, `LAUNCH_LIMIT`, `Ancestry`, `count_launches` |
 | `Exporter`, `Export`, `Result`, `Gap`, `Behind` | `Exporter`, `export`, `ExportResult`, `Gap`, `Behind`; the result reads and writes as Go's JSON does (gojson) |
 | `Share` (a package variable) | `Exporter::share`, a `netfs::Fs` |
-| `Connect`, `PrepareStaging`, `ClearStaging`, `Command`, `StayAwake`, `LaunchCounter`, `ReadStarts`, `LiveAncestry` | not yet: the Windows calls are the next part |
+| `Connect`, `PrepareStaging`, `ClearStaging`, `Command`, `LaunchCounter`, `ReadStarts`, `LiveAncestry` | not yet: the Windows calls are the next part |
 
 What differs from the Go, on purpose or as a known gap:
 

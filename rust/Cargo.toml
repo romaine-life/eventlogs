@@ -27,6 +27,10 @@ logline = { git = "https://forgejo.romaine.life/ordos/logline", tag = "v0.1.9" }
 netfs = { git = "https://forgejo.romaine.life/ordos/netfs", tag = "v0.1.10" }
 serde = { version = "1.0.229", features = ["derive"] }
 
+[target.'cfg(windows)'.dependencies]
+# SetThreadExecutionState, for stay_awake.
+windows-sys = { version = "0.61.2", features = ["Win32_System_Power"] }
+
 [dev-dependencies]
 # The comparison with Go reads the cases Go wrote (compare.rs).
 serde_json = "1.0.154"

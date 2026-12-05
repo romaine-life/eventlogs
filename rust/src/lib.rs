@@ -9,9 +9,9 @@
 //! nor skip one the local log still holds.
 //!
 //! This part is the logic that runs on stand-ins: the logs, their folder names, the PC's
-//! name, the launch count and the exporter with its command runner passed in. The Windows
-//! calls (the share's sign-in, the staging folder, running a command, keeping the PC
-//! awake, reading process starts) come in a later part.
+//! name, the launch count and the exporter with its command runner passed in, plus
+//! `stay_awake`, which home-sync takes. The other Windows calls (the share's sign-in, the
+//! staging folder, running a command, reading process starts) come in a later part.
 
 mod export;
 mod launches;
@@ -85,4 +85,18 @@ pub fn pc_name(home: &str) -> std::io::Result<String> {
         return Err(std::io::Error::other(format!("{file} names no PC")));
     }
     Ok(reg.name)
+}
+
+/// Go's `StayAwake`: holds off sleep for the calling thread's life, so a PC that woke for a
+/// moment finishes the export it started. Like the Go, it reports nothing: a refused call
+/// leaves the PC's own sleep timer in charge.
+#[cfg(windows)]
+pub fn stay_awake() {
+    use windows_sys::Win32::System::Power::{
+        ES_CONTINUOUS, ES_SYSTEM_REQUIRED, SetThreadExecutionState,
+    };
+    // SAFETY: SetThreadExecutionState takes flags only and touches no memory of ours.
+    unsafe {
+        SetThreadExecutionState(ES_CONTINUOUS | ES_SYSTEM_REQUIRED);
+    }
 }
