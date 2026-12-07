@@ -21,8 +21,8 @@ import (
 	"strings"
 	"time"
 
-	"forgejo.romaine.life/ordos/logline"
-	"forgejo.romaine.life/ordos/netfs"
+	"forgejo.romaine.life/ix/logline"
+	"forgejo.romaine.life/ix/netfs"
 )
 
 const gb = 1 << 30

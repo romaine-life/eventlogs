@@ -14,7 +14,7 @@ import (
 	"testing"
 	"time"
 
-	"forgejo.romaine.life/ordos/logline"
+	"forgejo.romaine.life/ix/logline"
 )
 
 // TestCompare writes the Go package's answers over generated inputs into

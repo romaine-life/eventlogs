@@ -10,21 +10,21 @@ publish = false
 [dependencies]
 # Go's file calls (Open, OpenFile, Rename, Remove, MkdirAll, ReadFile, IsNotExist) and their
 # errors in Go's words.
-goos = { git = "https://forgejo.romaine.life/ordos/goos", tag = "v0.1.8" }
+goos = { git = "https://forgejo.romaine.life/ix/goos", tag = "v0.1.8" }
 # The result file and the PC's registration, read and written as Go's encoding/json does.
-gojson = { git = "https://forgejo.romaine.life/ordos/gojson", tag = "v0.1.0" }
+gojson = { git = "https://forgejo.romaine.life/ix/gojson", tag = "v0.1.0" }
 # Go's path/filepath: Join, Base, Dir and Glob. The tag goos and netfs take, so the build
 # holds one copy.
-gopath = { git = "https://forgejo.romaine.life/ordos/gopath", tag = "v0.1.4" }
+gopath = { git = "https://forgejo.romaine.life/ix/gopath", tag = "v0.1.4" }
 # Go's ToLower, TrimSpace, %q and ParseUint, with Go's error words.
-gostrings = { git = "https://forgejo.romaine.life/ordos/gostrings", tag = "v0.1.2" }
+gostrings = { git = "https://forgejo.romaine.life/ix/gostrings", tag = "v0.1.2" }
 # Record times and archive stamps, parsed and written as Go's time package does.
-gotime = { git = "https://forgejo.romaine.life/ordos/gotime", tag = "v0.1.5" }
+gotime = { git = "https://forgejo.romaine.life/ix/gotime", tag = "v0.1.5" }
 # The export's lines, in the house's log format.
-logline = { git = "https://forgejo.romaine.life/ordos/logline", tag = "v0.1.9" }
+logline = { git = "https://forgejo.romaine.life/ix/logline", tag = "v0.1.9" }
 # Lists the share's folders, retrying a network error over a slow link, as the Go's Share. On
 # goos v0.1.4 too, so its errors are the one goos's is_not_exist recognises.
-netfs = { git = "https://forgejo.romaine.life/ordos/netfs", tag = "v0.1.10" }
+netfs = { git = "https://forgejo.romaine.life/ix/netfs", tag = "v0.1.10" }
 serde = { version = "1.0.229", features = ["derive"] }
 
 [target.'cfg(windows)'.dependencies]

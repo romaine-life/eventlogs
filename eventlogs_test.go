@@ -11,7 +11,7 @@ import (
 	"testing"
 	"time"
 
-	"forgejo.romaine.life/ordos/logline"
+	"forgejo.romaine.life/ix/logline"
 )
 
 // fakeLogs stands in for wevtutil and tar: spans is each log's oldest and newest
