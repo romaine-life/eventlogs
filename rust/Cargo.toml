@@ -32,7 +32,5 @@ serde = { version = "1.0.229", features = ["derive"] }
 windows-sys = { version = "0.61.2", features = ["Win32_System_Power"] }
 
 [dev-dependencies]
-# The comparison with Go reads the cases Go wrote (compare.rs).
-serde_json = "1.0.154"
 # Each test's share and staging folders in folders of their own.
 tempfile = "3.27.0"

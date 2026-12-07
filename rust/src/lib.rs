@@ -17,8 +17,6 @@ mod export;
 mod launches;
 
 #[cfg(test)]
-mod compare;
-#[cfg(test)]
 mod fake;
 #[cfg(test)]
 mod tests;

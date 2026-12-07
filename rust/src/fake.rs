@@ -1,5 +1,5 @@
-//! A stand-in for wevtutil and tar, as the Go tests' fakeLogs and the comparison's cmpLogs
-//! (eventlogs_test.go, compare_test.go): `spans` is each log's oldest and newest record,
+//! A stand-in for wevtutil and tar, as the Go tests' fakeLogs
+//! (eventlogs_test.go): `spans` is each log's oldest and newest record,
 //! record n was written n minutes into November, and an export's archive holds the query
 //! it was exported with. `short` makes a log's newest-first read land that many records
 //! early; `fail` fails a log's export; `garbage` is what every read of a log answers instead
