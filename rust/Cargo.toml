@@ -19,12 +19,12 @@ gopath = { git = "https://forgejo.romaine.life/ix/gopath" }
 # Go's ToLower, TrimSpace, %q and ParseUint, with Go's error words.
 gostrings = { git = "https://forgejo.romaine.life/ix/gostrings" }
 # Record times and archive stamps, parsed and written as Go's time package does.
-gotime = { git = "https://forgejo.romaine.life/ix/gotime", tag = "v0.1.10" }
+gotime = { git = "https://forgejo.romaine.life/ix/gotime" }
 # The export's lines, in the house's log format.
 logline = { git = "https://forgejo.romaine.life/ix/logline", tag = "v0.1.13" }
-# Lists the share's folders, retrying a network error over a slow link, as the Go's Share. On
-# goos v0.1.4 too, so its errors are the one goos's is_not_exist recognises.
-netfs = { git = "https://forgejo.romaine.life/ix/netfs", tag = "v0.1.13" }
+# Lists the share's folders, retrying a network error over a slow link, as the Go's Share. Untagged,
+# as goos is, so its errors are the one goos's is_not_exist recognises.
+netfs = { git = "https://forgejo.romaine.life/ix/netfs" }
 serde = { version = "1.0.229", features = ["derive"] }
 
 [target.'cfg(windows)'.dependencies]

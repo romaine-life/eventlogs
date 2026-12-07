@@ -360,7 +360,7 @@ source = "git+https://forgejo.romaine.life/ix/gostrings#42c2b1adab4d016384f58701
 [[package]]
 name = "gotime"
 version = "0.1.8"
-source = "git+https://forgejo.romaine.life/ix/gotime?tag=v0.1.10#b1c7896175d71eab720174fd8796974269785d68"
+source = "git+https://forgejo.romaine.life/ix/gotime#b1c7896175d71eab720174fd8796974269785d68"
 dependencies = [
  "gojson",
  "serde",
@@ -757,7 +757,7 @@ dependencies = [
 [[package]]
 name = "netfs"
 version = "0.1.11"
-source = "git+https://forgejo.romaine.life/ix/netfs?tag=v0.1.13#940c67bbd884baa2556af78ff4624dc43f142e3a"
+source = "git+https://forgejo.romaine.life/ix/netfs#940c67bbd884baa2556af78ff4624dc43f142e3a"
 dependencies = [
  "goos",
  "gopath",
